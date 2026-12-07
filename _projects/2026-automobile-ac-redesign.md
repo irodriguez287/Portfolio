@@ -42,6 +42,10 @@ The system has assumed steady-state operation, negligible pressure losses, and n
 | Condenser outlet subcooling | 0 K |
 | Expansion process | Isenthalpic |
 
+
+## Provided R-134a Baseline Summary
+
+![Provided Summary]({{ site.baseurl }}/assets/images/summ.png)
 ## Methodology
 
 Describe your calculations, engineering principles,
