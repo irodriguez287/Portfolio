@@ -52,7 +52,7 @@ The system has assumed steady-state operation, negligible pressure losses, and n
 ![Provided Summary]({{ site.baseurl }}/assets/images/calc2.png)
 
 ## R-1234yf Summary
-
+![Provided Summary]({{ site.baseurl }}/assets/images/table.png)
 ## Results & Comparison
 
 
