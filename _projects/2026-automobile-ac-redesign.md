@@ -46,18 +46,20 @@ The system has assumed steady-state operation, negligible pressure losses, and n
 ## Provided R-134a Baseline Summary
 
 ![Provided Summary]({{ site.baseurl }}/assets/images/summ.png)
-## Methodology
 
-Describe your calculations, engineering principles,
-assumptions, and approach.
+## Calculations 
+![Provided Summary]({{ site.baseurl }}/assets/images/calc1.png)
+![Provided Summary]({{ site.baseurl }}/assets/images/calc2.png)
 
-## Results and Analysis
+## R-1234yf Summary
 
-Present your results and explain their significance.
+## Results & Comparison
 
-## Reflection
 
-Discuss what you learned from completing this project.
+
+## Analysis
+
+
 
 
 
