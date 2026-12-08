@@ -56,6 +56,7 @@ The system has assumed steady-state operation, negligible pressure losses, and n
 ## Results & Comparison
 ![Provided Summary]({{ site.baseurl }}/assets/images/comp.png)
 
+Converting the automotive air-conditioning system from R-134a to R-1234yf while maintaining the same cooling capacity of 6.50 kW results in a 33.7% increase in refrigerant mass flow rate and a 14.6% increase in compressor inlet volumetric flow rate. Consequently, compressor displacement must increase by 14.6%, assuming constant compressor speed and volumetric efficiency. Compressor power increases by 10.5%, cooling COP decreases by 9.5%, and condenser heat rejection increases by 2.3%. Additionally, the evaporator pressure increases by 2.9%, while the condenser pressure decreases by 1.26%, reducing the compressor pressure ratio. These results suggest that a larger-displacement compressor and a resized expansion valve may be necessary to accommodate the increased refrigerant flow and altered operating pressures. The condenser should also be evaluated to ensure sufficient heat-rejection capacity. Ultimately, differences in refrigerant properties require component modifications even when cooling capacity and evaporator temperature remain unchanged.
 
 
 
