@@ -10,6 +10,7 @@ imagealt:  Bridge
 The Ithaca community is planning to construct a lightweight pedestrian bridge across a
 narrow gorge. The bridge must support pedestrians safely while minimizing the amount of
 material used in its construction.
+
 I am responsible for the following:
 1. Proposing a suitable truss configuration.
 2. Selecting appropriate material, cross-sectional geometry and dimensions of each
@@ -18,4 +19,5 @@ member.
 4. Minimizing the total weight of the structure while satisfying all design requirements.
 
 ## AI Consult for Initial Bridge Design
- Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
+ Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. 
+ I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
