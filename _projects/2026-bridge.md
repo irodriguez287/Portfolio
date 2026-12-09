@@ -42,6 +42,7 @@ Firstly, I want to choose a specific truss design for the bridge. Then, I want t
  I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
 
  ## Designs
- I have decided on a Warren truss shaped bridge made rom structural steel, as is common. My designs will be trusses of varying heights of 2m, 2.5m, and 3m, and varying cross sections, such as solid cylinders, hollow cylinders, and hollow rectangles.
- 
+
+ I have decided on a Warren truss shaped bridge made from structural steel, as is typical and I don't want the weight addition of concrete. My designs will be trusses of varying heights of 2m, 2.5m, and 3m, and varying cross sections, such as solid cylinders, hollow cylinders, and hollow rectangles.
+
  Below are drawings of each as well as a basic FBD for my bridge design:
