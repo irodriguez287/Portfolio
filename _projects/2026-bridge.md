@@ -1,13 +1,21 @@
 ---
 layout: project
 title: Bridge Design
-description: Class project designing bridge to demonstrate statics knowledge
+description: Bridge design end of year project to demonstrate statics knowledge
 featured: true  # change to true to always show this project on your home page
 image: /assets/images/brpic2.png
 imagealt:  Bridge
 ---
 ## Project Overview
-
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a
+narrow gorge. The bridge must support pedestrians safely while minimizing the amount of
+material used in its construction.
+I am responsible for the following:
+1. Proposing a suitable truss configuration.
+2. Selecting appropriate material, cross-sectional geometry and dimensions of each
+member.
+3. Verifying that the structure meets the required factor of safety.
+4. Minimizing the total weight of the structure while satisfying all design requirements.
 
 ## AI Consult for Initial Bridge Design
- Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple sources advised standard warren or pratt bridges were better for that distance.
+ Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
