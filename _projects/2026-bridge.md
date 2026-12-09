@@ -51,7 +51,11 @@ Firstly, I want to choose a specific truss design for the bridge. Then, I want t
 
 
 ## Analysis & Calculations
-
+![Provided Summary]({{ site.baseurl }}/assets/images/c1.png)
+![Provided Summary]({{ site.baseurl }}/assets/images/c2.png)
+![Provided Summary]({{ site.baseurl }}/assets/images/c3.png)
+![Provided Summary]({{ site.baseurl }}/assets/images/c4.png)
+![Provided Summary]({{ site.baseurl }}/assets/images/c5.png)
 ## Final Design
 
 Based on the nine design iterations, Design A2 is the most weight-efficient configuration tested that satisfies all modeled structural requirements.inal My proposed final design consists of two identical Warren trusses with a span of 12 meters, a height of 2 meters, and a bridge width of 2 meters. All longitudinal truss members will utilize circular hollow steel componentss with an outer diameter of 38 mm. Under the required pedestrian loading and member self-weight, the design has a minimum yielding factor of safety of 6.76, a minimum Euler buckling factor of safety of 2.057, a max vertical deflection of 3.782 mm, and a combined longitudinal truss mass of 252.90 kg.
