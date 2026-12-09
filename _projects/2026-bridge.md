@@ -3,7 +3,7 @@ layout: project
 title: Bridge Design
 description: Class project designing bridge to demonstrate statics knowledge
 featured: true  # change to true to always show this project on your home page
-image: /assets/images/brpic.png
+image: /assets/images/brpic2.png
 imagealt:  Bridge
 ---
 ## Project Overview
