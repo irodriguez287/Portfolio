@@ -33,6 +33,15 @@ kN total vertical load.
 
 • Symmetrical about the centerline of the bridge.
 
+
+## Plan for Optimal Bridge
+Firstly, I want to choose a specific truss design for the bridge. Then, I want to identify a material I think is suitable for the bridge and keep that constant for all my bridge scenarios. Then, the variables I'm looking to change for efficiency are going to be the height of the bridge and the member cross-sectional geometry.
+
 ## AI Consult for Initial Bridge Design
  Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. 
  I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
+
+ ## Designs
+ I have decided on a Warren truss shaped bridge made rom structural steel, as is common. My designs will be trusses of varying heights of 2m, 2.5m, and 3m, and varying cross sections, such as solid cylinders, hollow cylinders, and hollow rectangles.
+ 
+ Below are drawings of each as well as a basic FBD for my bridge design:
