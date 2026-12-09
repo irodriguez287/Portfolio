@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Bridge Design
-description: Bridge design end of year project to demonstrate statics knowledge
+description: End of year engineering class project to demonstrate statics knowledge
 featured: true  # change to true to always show this project on your home page
 image: /assets/images/brpic2.png
 imagealt:  Bridge
