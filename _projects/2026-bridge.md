@@ -46,3 +46,11 @@ Firstly, I want to choose a specific truss design for the bridge. Then, I want t
  I have decided on a Warren truss shaped bridge made from structural steel, as is typical and I don't want the weight addition of concrete. To simplify the optimization process and maintain a consistent basis for comparison, the material, configuration, span, and loading conditions are going to be held constant. I selected 2 design variables: truss height and member cross-sectional geometry. Three heights of 2.0, 2.5, and 3.0 meters are goig to be considered alongside solid cylindrical, hollow cylindrical, and hollow rectangular cross sections, which results in nine potential design configurations.
 
  Below are drawings of each as well as a basic FBD for my bridge design:
+
+
+
+
+ ## Analysis & Calculations
+
+ ## Final Design
+
