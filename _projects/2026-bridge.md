@@ -22,10 +22,15 @@ member.
 ![Provided Summary]({{ site.baseurl }}/assets/images/tab.png)
 • The bridge must support a uniformly distributed pedestrian load equivalent to a 30
 kN total vertical load.
+
 • The loading must be transferred symmetrically to the two longitudinal trusses.
+
 • Include the self-weight of the truss members in your final design verification.
+
 • Design must be rigid.
+
 • Constructed from straight members connected by idealized pin joints.
+
 • Symmetrical about the centerline of the bridge.
 
 ## AI Consult for Initial Bridge Design
