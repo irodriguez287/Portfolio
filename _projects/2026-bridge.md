@@ -41,8 +41,8 @@ Firstly, I want to choose a specific truss design for the bridge. Then, I want t
  Input: what type of truss bridge is traditionally most optimal for mid distances like 40 ft. 
  I initially wanted to do a camelback design or a parker style because I thought they were cooler looking, however, multiple other sources advised standard warren or pratt bridges were better for that distance. I went ahead and chose a warren bridge for my initial base design purely off of shape preference and familiarity with that truss.
 
- ## Designs
+## Designs & Approach
 
- I have decided on a Warren truss shaped bridge made from structural steel, as is typical and I don't want the weight addition of concrete. My designs will be trusses of varying heights of 2m, 2.5m, and 3m, and varying cross sections, such as solid cylinders, hollow cylinders, and hollow rectangles.
+ I have decided on a Warren truss shaped bridge made from structural steel, as is typical and I don't want the weight addition of concrete. To simplify the optimization process and maintain a consistent basis for comparison, the material, configuration, span, and loading conditions are going to be held constant. I selected 2 design variables: truss height and member cross-sectional geometry. Three heights of 2.0, 2.5, and 3.0 meters are goig to be considered alongside solid cylindrical, hollow cylindrical, and hollow rectangular cross sections, which results in nine potential design configurations.
 
  Below are drawings of each as well as a basic FBD for my bridge design:
