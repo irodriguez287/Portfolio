@@ -47,7 +47,7 @@ Firstly, I want to choose a specific truss design for the bridge. Then, I want t
 
  Below are drawings of each as well as a basic FBD for my bridge design:
 
-
+![Provided Summary]({{ site.baseurl }}/assets/images/des.png)
 
 
 ## Analysis & Calculations
